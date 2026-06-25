@@ -1,5 +1,7 @@
 # mern-stack
 
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
 A full-stack web app built while learning the MERN stack. This repo covers the fundamentals — connecting a React frontend to a Node/Express backend with MongoDB as the database.
 
 ---
