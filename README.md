@@ -47,9 +47,3 @@ mern-stack/
 ## Notes
 
 This was a learning project — the goal was to get comfortable with how the pieces of the MERN stack fit together, not to ship production-ready code. Expect rough edges.
-
----
-
-## License
-
-MIT
